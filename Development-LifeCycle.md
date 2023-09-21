@@ -1,3 +1,6 @@
+## Persoonlijke DLC
+
+
 ## Analyse
 Wij beginnen onze teamopdracht met het schrijven van het teamcanvas, het verdelen van de rollen en het aanmaken van de benodigde communicatiekanalen. <br>
 Nu de praktische zaken geregeld zijn, beginnen wij aan ons designproces en dat doen we online. Wij gaan allereerst opzoek naar inspiratie en plaatsen dit op ons Miro bord. Aan de hand van deze inspiratie gaan wij brainstormen over onze ideeën. 
