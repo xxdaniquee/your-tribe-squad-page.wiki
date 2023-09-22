@@ -5,6 +5,12 @@
 Meestal vind ik samenwerken met een team niet zo fijn, omdat het grote groepjes zijn en ik vaak een beetje op de achtergrond verdwijn. Maar in dit groepje voelde ik mij heel erg op mijn gemak en durfde ik ook mijn mening te geven en meer naar de voorgrond te stappen. Ik heb gemerkt dat ik beter kan functioneren wanneer er een planning is en ik ook weet wat er van mij wordt verwacht. Ik heb in deze groep dan ook de team leader taak op mij genomen en voor deze duidelijkheid gezorgd. Dit was voor zowel mijzelf, als mijn teamgenoten, heel fijn, dit is ook terug te zien in de feedback die ik kreeg. <br>
 Beide teamgenoten geven aan dat ik meer ruimte moet nemen om te focussen wanneer ik ergens aan werk. Ik weet dat dit altijd beter kan, maar dat hier ook altijd gewoon moeite mee ga hebben. Het enige wat ik kan doen is een rustige plek zoeken om verder te werken of op dat moment even afstand nemen en er op een later moment aan verder werken. 
 
+## Taken
+In ons Miro bord hebben wij een takenoverzicht. Dagelijks kijken wij naar wat er allemaal gedaan moet worden en hoe wij deze taken kunnen verdelen onder iedereen. Zo heeft iedereen elke dag iets te doen. Wanneer een taak klaar is, bespreken wij wat we hebben gedaan en dan is het voltooid. Hieronder is te zien wat wij allemaal verdeeld hebben. De oranje blaadjes zijn mijn taken.
+
+![Screenshot 2023-09-22 at 13 38 59](https://github.com/xxdaniquee/your-tribe-squad-page/assets/128936068/2c146775-5cb5-45d9-946c-ec7b64292e7a)
+
+
 ## Kampvuursessie 
 
 ### Hoe ging de samenwerking?
