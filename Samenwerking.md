@@ -5,6 +5,8 @@
 Meestal vind ik samenwerken met een team niet zo fijn, omdat het grote groepjes zijn en ik vaak een beetje op de achtergrond verdwijn. Maar in dit groepje voelde ik mij heel erg op mijn gemak en durfde ik ook mijn mening te geven en meer naar de voorgrond te stappen. Ik heb gemerkt dat ik beter kan functioneren wanneer er een planning is en ik ook weet wat er van mij wordt verwacht. Ik heb in deze groep dan ook de team leader taak op mij genomen en voor deze duidelijkheid gezorgd. Dit was voor zowel mijzelf, als mijn teamgenoten, heel fijn, dit is ook terug te zien in de feedback die ik kreeg. <br>
 Beide teamgenoten geven aan dat ik meer ruimte moet nemen om te focussen wanneer ik ergens aan werk. Ik weet dat dit altijd beter kan, maar dat hier ook altijd gewoon moeite mee ga hebben. Het enige wat ik kan doen is een rustige plek zoeken om verder te werken of op dat moment even afstand nemen en er op een later moment aan verder werken. 
 
+## Kampvuursessie 
+
 ### Hoe ging de samenwerking?
 De samenwerking is goed verlopen. Wij hebben gewerkt met een gestuctureerde planning, zodat het voor iedereen duidelijk was wat er moest gebeuren. We hebben gebruik gemaakt van ieder zijn sterkte punten en elkaar geholpen als een ander dat nodig had.
 We hebben allemaal adhd en hierdoor begrijpen wij elkaar, maar wat daarmee vooral heeft geholpen is eerlijkheid. Namelijk aangegeven als iets niet werkt, of als je een keer gewoon moeite hebt met concentratie. En in dit groepje was het ook oke om hier eerlijk over te zijn, omdat dat geaccepteerd werd.
